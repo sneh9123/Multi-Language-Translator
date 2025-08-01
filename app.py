@@ -1,7 +1,7 @@
 import os
 from flask import Flask, render_template, request, url_for
 from werkzeug.utils import secure_filename
-from utils.granite_api import translate_course_content
+#from utils.granite_api import translate_course_content
 
 # App configuration
 UPLOAD_FOLDER = 'static/uploads'
